@@ -37,7 +37,7 @@ modules:
     buildsystem: simple
     build-options:
       env:
-        ReleaseVersion: '1.35'
+        ReleaseVersion: '1.35.1'
     only-arches:
       - x86_64
 
@@ -61,8 +61,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/LordOfDragons/dragengine.git
-        tag: 'v1.35'
-        commit: 86796381bbe0dc4b06a05c2447e283f4e4e9ce9f
+        tag: 'v1.35.1'
+        commit: a31cb14ddc48152cc854c4976e8aab3ff55a3903
 
       - type: file
         url: https://dragondreams.s3.eu-central-1.amazonaws.com/dragengine/extern/eossdk/eossdk-1.17.0.zip
@@ -120,7 +120,7 @@ modules:
 
       - type: file
         url: https://github.com/LordOfDragons/denetwork/releases/download/v1.2/denetworkcpp-unix-x64-1.2.tar.bz2
-        sha256: ff608d43b23601a2699f6a4cd96491732797550e42e44a00adb3823a84551da0
+        sha256: 9bf4c82ef36bb327bf097023213c3b98878c03452412365f024cb5feec596a7d
         dest: extern/denetwork
         dest-filename: denetworkcpp-unix-x64-1.2.tar.bz2
 
